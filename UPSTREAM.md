@@ -4,8 +4,8 @@ pvstack tracks Lauren Tan's pstack directly from Cursor's plugin repository.
 
 - Repository: https://github.com/cursor/plugins
 - Path: `pstack/`
-- Commit: `837719080ab799afe01f1ed142f0feb64a6302bf`
-- Upstream version: 0.15.49
+- Commit: `fed69df5f88e94d4915417e88d6f7c37759625b6`
+- Upstream version: 0.15.51
 
 Update with `node tools/sync-upstream.mjs --ref main`, review the diff, then commit.
 `node tools/sync-upstream.mjs --check` fails when the tree has drifted from this pin.
